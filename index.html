@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clínica Visão+ — Cuidados Oftalmológicos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- header -->
+  <header>
+    <div class="nav-wrap container">
+      <!-- logo -->
+      <div class="logo">Visão+</div>
+      <!-- menu -->
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <!-- botao agendar -->
+      <a href="#contato" class="btn-appoint">Agendar</a>
+    </div>
+  </header>
+
+  <!--foto do senhor-->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <!-- titulo escrito na foto do senhor -->
+      <h1>Cuidando da sua visão com carinho e tecnologia</h1>
+      <p>Tratamento especializado para todas as idades com muito cuidado!</p>
+      <!-- botao p contato -->
+      <a href="#contato" class="btn-appoint">Agende sua consulta</a>
+    </div>
+  </section>
+
+  <!--pag sobre nos-->
+  <section id="sobre" class="about container">
+    <div>
+      <h2>Sobre nós</h2><br>
+      <!-- texto -->
+      <p>A Visão+ nasceu com o propósito de transformar a forma como as pessoas cuidam da saúde ocular, somos referência
+        no tratamento oftalmológico, especialmente, nas áreas de diagnóstico, cirurgia e terapia.
+        Nosso compromisso vai além de exames: oferecemos uma experiência completa, desde o acolhimento até os
+        tratamentos mais avançados. Para quem sofre com miopia, oferecemos soluções modernas como lentes personalizadas
+        e cirurgia refrativa. Já para quem busca prevenção e qualidade de vida, realizamos check-ups detalhados para
+        identificar problemas como catarata, glaucoma e degeneração macular antes que afetem sua rotina. Cada detalhe da
+        Visão+ foi pensado para proporcionar confiança, bem-estar e o futuro que seus olhos merecem.</p>
+    </div>
+    <!-- imagem recep da clinica -->
+    <img src="recep.jpg" alt="Equipe oftalmológica atendendo pacientes">
+  </section>
+
+  <!--servicos-->
+  <section id="servicos" class="services">
+    <div class="container">
+      <h2>Nossos serviços</h2>
+      <p>Conheça as principais áreas de atuação da clínica.</p>
+      <div class="cards">
+        <!-- caixinhas d cada serviço da clinica -->
+        <div class="card">
+          <h4>Exames de visão</h4>
+          <p>Exames completos como acuidade visual, refração, tonometria e mapeamento de retina.</p>
+        </div>
+        <div class="card">
+          <h4>Cirurgias a laser</h4>
+          <p>Procedimentos modernos para miopia, hipermetropia e astigmatismo.</p>
+        </div>
+        <div class="card">
+          <h4>Tratamento de catarata</h4>
+          <p>Facoemulsificação com implante de lentes intraoculares seguras.</p>
+        </div>
+        <div class="card">
+          <h4>Lentes de contato e óculos</h4>
+          <p>Ajuste personalizado de óculos e lentes de contato, com conforto e estilo.</p>
+        </div>
+        <div class="card">
+          <h4>Consultas preventivas</h4>
+          <p>Diagnóstico precoce e acompanhamento contínuo para preservar sua visão.</p>
+        </div>
+        <div class="card">
+          <h4>Acompanhamento pós-operatório</h4>
+          <p>Monitoramento completo após cirurgias para recuperação segura.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--depoimentos-->
+  <section id="depoimentos" class="testimonials container">
+    <h2>Depoimentos</h2>
+
+    <div class="t-content">
+      <div class="t-photo"><img src="depoana.jpg" alt="Ana"></div>
+      <p>"Fiz cirurgia a laser e voltei a enxergar com clareza. Atendimento impecável."</p>
+      <strong>- Ana, 28 anos</strong>
+    </div>
+
+    <div class="t-content">
+      <div class="t-photo"><img src="depojoao.jpg" alt="João"></div>
+      <p>"Fui na Visão+ ver se havia algum jeito de cuidar da minha catarata..."</p>
+      <strong>- João, 67 anos</strong>
+    </div>
+  </section>
+
+  <!--contatos-->
+  <section id="contato" class="contact">
+    <div class="container contato-container">
+      <!--formulario-->
+      <div class="contato-form">
+        <h2>Contato</h2>
+        <form id="contactForm">
+          <div class="form-grid">
+            <input type="text" id="name" placeholder="Nome" required>
+            <input type="email" id="email" placeholder="E-mail" required>
+            <input type="tel" id="phone" placeholder="Telefone" required>
+            <input type="text" id="subject" placeholder="Assunto">
+          </div>
+          <textarea id="message" placeholder="Mensagem" required></textarea>
+          <button type="submit" class="btn-appoint">Enviar</button>
+          <div class="success" id="successMsg">Mensagem enviada com sucesso!</div>
+        </form>
+      </div>
+
+      <!-- contato e loc -->
+      <div class="contato-detalhes">
+        <h2>Nossos Contatos</h2>
+        <p><strong>Telefone:</strong> (11) 98625-1458</p>
+        <p><strong>Email:</strong> sac@inst.med.br</p>
+
+        <!-- map e redes -->
+        <div class="mapa-social">
+          <div class="mapa">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.1522063578504!2d-46.60541002285391!3d-23.59887366297505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5b9bde7faf33%3A0x9525482c5db29762!2zUHJveiBFZHVjYcOnw6NvIC0gU2Fjb23Dow!5e0!3m2!1sen!2sbr!4v1759386086208!5m2!1sen!2sbr"
+              width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <div class="social">
+            <a href="#"><img src="logo-facebook.jpg" alt="Facebook"></a>
+            <a href="#"><img src="Instagram_logo_2022.svg.png" alt="Instagram"></a>
+            <a href="#"><img src="WhatsApp.svg.webp" alt="Whatsapp"></a>
+          </div>
+        </div>
+
+        <!-- horarios -->
+        <div class="horarios">
+          <p><strong>Horário Funcionamento:</strong><br>
+            Segunda – Sexta: 08:00 – 18:00 <br>
+            Sábado: 08:00 – 12:00
+          </p>
+          <p><strong>Urgências Oftalmológicas:</strong><br>
+            Segunda – Sexta: 08:00 – 17:00
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer>
+    <p>&copy; <span id="year"></span> Visão+. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
